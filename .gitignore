@@ -1,0 +1,21 @@
+# RVC modelos
+models/
+rvc/
+*.pth
+*.index
+
+# Dependências
+node_modules/
+venv/
+
+# Saídas
+outputs/
+uploads/
+tmp/
+
+# Cache
+_pycache_/
+*.pyc
+
+# Outros
+.env

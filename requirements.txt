@@ -1,0 +1,26 @@
+fastapi
+uvicorn
+numpy
+scipy
+librosa
+soundfile
+resampy
+numba
+python-multipart
+# AI dependencies
+torch
+torchcrepe
+einops
+faiss-cpu
+fairseq==0.12.2
+hydra-core==1.0.7
+omegaconf==2.0.6
+# Audio / Utils
+ffmpeg-python
+av
+onnxruntime
+praat-parselmouth
+pyasn1
+pyworld
+# Ensure setuptools is present for older packages
+setuptools

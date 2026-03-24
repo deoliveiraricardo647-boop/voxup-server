@@ -1,0 +1,12 @@
+venv
+node_modules
+outputs
+tmp
+uploads
+*.log
+*.wav
+*.mp3
+*.zip
+pycache
+.git
+.gitignore
